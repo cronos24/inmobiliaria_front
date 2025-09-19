@@ -1,0 +1,14 @@
+:root { color-scheme: light; }
+
+html, body, #root {
+  height: 100%;
+  background: var(--surface-ground);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+}
+
+/* Menos borde visual en tarjetas y menús */
+.p-menubar { border: 0; }
+.p-card { width: 100%; }
